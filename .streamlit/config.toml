@@ -1,0 +1,20 @@
+# Dark banking / security theme (colours approved in docs/OPEN_DECISIONS.md, E1).
+# The same colours are kept in src/config.py (THEME); a test checks they match.
+[theme]
+base = "dark"
+primaryColor = "#2DD4BF"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111B2E"
+textColor = "#E6EDF7"
+
+[server]
+# Local use: Streamlit opens the browser itself. For servers/tests add: --server.headless true
+headless = false
+runOnSave = false
+enableCORS = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

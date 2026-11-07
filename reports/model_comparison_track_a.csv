@@ -1,0 +1,7 @@
+model,type,selected,threshold,val_pr_auc,val_precision,val_recall,val_f1,test_pr_auc,test_precision,test_recall,test_f1,train_seconds
+Logistic Regression (class weight),supervised,False,1.0,0.6804,0.8222,0.7551,0.7872,0.7657,0.8804,0.8182,0.8482,1.8
+Logistic Regression + SMOTE,supervised,False,0.99973,0.6842,0.8605,0.7551,0.8043,0.7591,0.875,0.7778,0.8235,1.7
+Random Forest (class weight),supervised,False,0.40978,0.7719,0.8261,0.7755,0.8,0.8571,0.8617,0.8182,0.8394,77.8
+Random Forest + SMOTE,supervised,True,0.70474,0.7958,0.8824,0.7653,0.8197,0.8689,0.9318,0.8283,0.877,118.5
+Random Forest (tuned),supervised,False,0.45239,0.7608,0.8409,0.7551,0.7957,0.8404,0.871,0.8182,0.8438,535.3
+Isolation Forest (unsupervised),unsupervised,False,0.72373,0.189,0.3269,0.3469,0.3366,0.2091,0.2547,0.2727,0.2634,4.3

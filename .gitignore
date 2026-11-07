@@ -1,0 +1,34 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Large / private data that must not be committed
+# the Kaggle file (about 150 MB): download it yourself, see README
+data/creditcard.csv
+# the local SQLite database
+data/transactions.db
+*.db
+*.sqlite3
+
+# Temporary and OS files
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# NOT ignored on purpose: models/*.joblib, reports/, data/track_a_holdout_sample.csv
+# (they are small and let the app run without retraining)

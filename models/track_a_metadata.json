@@ -1,0 +1,121 @@
+{
+  "track": "A",
+  "selected_model": "Random Forest + SMOTE",
+  "selection_rule": "highest validation PR-AUC",
+  "threshold": 0.7047388462834318,
+  "threshold_rule": "maximum F1 on the validation set",
+  "feature_list": [
+    "Time",
+    "Amount",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28"
+  ],
+  "target": "Class",
+  "data_source": "KAGGLE_REAL",
+  "is_real_data": true,
+  "data_note": "Real Kaggle 'Credit Card Fraud Detection' file (mlg-ulb).",
+  "training_date": "2026-11-07T14:09:12",
+  "fast_mode": false,
+  "random_state": 42,
+  "splits": {
+    "train": {
+      "rows": 170884,
+      "fraud": 295,
+      "fraud_rate": 0.0017263172678542169
+    },
+    "validation": {
+      "rows": 56961,
+      "fraud": 98,
+      "fraud_rate": 0.0017204754130018785
+    },
+    "test": {
+      "rows": 56962,
+      "fraud": 99,
+      "fraud_rate": 0.0017380007724447878
+    }
+  },
+  "smote": {
+    "sampling_strategy": 0.2,
+    "k_neighbors": 5
+  },
+  "tuning": {
+    "best_params": {
+      "n_estimators": 150,
+      "min_samples_leaf": 1,
+      "max_features": 0.3,
+      "max_depth": 12
+    },
+    "cv_best_pr_auc": 0.883412552383808,
+    "n_iter": 8,
+    "cv_folds": 3,
+    "tuning_rows": 30295,
+    "tuning_fraud_rows": 295,
+    "tuning_seconds": 344.0
+  },
+  "model_hyperparameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "holdout_sample": {
+    "file": "track_a_holdout_sample.csv",
+    "rows": 200,
+    "fraud_rows": 50
+  },
+  "files": {
+    "best_model": "track_a_best_model.joblib",
+    "isolation_forest": "track_a_isolation_forest.joblib",
+    "kmeans": "track_a_kmeans.joblib"
+  },
+  "library_versions": {
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "training_seconds": 757.3
+}

@@ -1,0 +1,4 @@
+model,type,selected,threshold,val_pr_auc,val_precision,val_recall,val_f1,test_pr_auc,test_precision,test_recall,test_f1,train_seconds
+Logistic Regression,supervised,False,0.89744,0.701,0.6964,0.6515,0.6732,0.7272,0.6719,0.6515,0.6615,0.1
+Random Forest,supervised,False,0.6489,0.7002,0.6345,0.697,0.6643,0.6982,0.6,0.6705,0.6333,1.2
+Gradient Boosting,supervised,True,0.27456,0.7204,0.6429,0.7159,0.6774,0.7068,0.6138,0.6742,0.6426,3.5
