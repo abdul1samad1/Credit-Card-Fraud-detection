@@ -35,7 +35,7 @@ navigation = st.navigation({
     ],
 })
 
-ui.sidebar_status()              # models, data source, simulator state (+ short disclaimer)
-# Each page starts with ui.page_header(): disclaimer banner, title and, if a model file is
-# missing, a clear message telling the user to run the training command (never a crash).
+ui.sidebar_status()              # short disclaimer line, models, data source, simulator state
+# Each page starts with ui.page_header(): title and, if a model file is missing, a clear
+# message telling the user to run the training command (never a crash).
 navigation.run()

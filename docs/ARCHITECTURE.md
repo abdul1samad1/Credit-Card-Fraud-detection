@@ -106,7 +106,7 @@ The hidden label is removed *before* the model is called, and a test checks that
 | `database.py` | SQLite create/insert/query/search/export/delete. |
 | `ui.py` | Shared Streamlit components: CSS, KPI cards, badges, charts. |
 
-**Root files:** `app.py` (navigation, theme, disclaimer), `.streamlit/config.toml` (theme).
+**Root files:** `app.py` (navigation, theme, sidebar status with the short disclaimer), `.streamlit/config.toml` (theme).
 
 **pages/**
 | Page | Role |

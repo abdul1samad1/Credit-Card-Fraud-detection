@@ -300,8 +300,7 @@ THEME = {
     "neutral": "#94A3B8",
 }
 APP_TITLE = "Fraud Detection & Transaction Monitoring"
-DISCLAIMER = ("ACADEMIC PROTOTYPE - NOT REAL BANK TRANSACTIONS. All data shown is synthetic or from a public "
-              "research dataset. No real bank, payment or customer account is connected.")
+DISCLAIMER_SHORT = "Academic prototype, NOT REAL BANK TRANSACTIONS"   # small muted line in the sidebar
 
 # =========================================================================== #
 # PAGES (Phase 6)

@@ -41,7 +41,9 @@ def test_app_starts_without_exception():
     at = new_app().run()
     assert not at.exception
     assert not at.error                                            # models exist, so no error banner
-    assert "NOT REAL BANK TRANSACTIONS" in texts(at)               # disclaimer is visible
+    side = " ".join(c.value for c in at.sidebar.caption)
+    assert config.DISCLAIMER_SHORT in side                         # small sidebar line is visible
+    assert "fd-banner" not in texts(at)                            # the large banner is gone
     assert at.title[0].value == "Overview"                         # Overview is the default page
 
 
@@ -55,7 +57,7 @@ def test_navigation_switches_to_every_page(page, title):
     at.switch_page(page).run()
     assert not at.exception, [e.value for e in at.exception]
     assert at.title[0].value == title
-    assert "NOT REAL BANK TRANSACTIONS" in texts(at)
+    assert "fd-banner" not in texts(at)                            # no large banner on any page
 
 
 def test_empty_database_does_not_crash_any_page():

@@ -48,7 +48,8 @@ def test_theme_colours_match_streamlit_config_file():
 
 
 def test_disclaimer_text():
-    assert "NOT REAL BANK TRANSACTIONS" in config.DISCLAIMER
+    assert config.DISCLAIMER_SHORT == "Academic prototype, NOT REAL BANK TRANSACTIONS"
+    assert not hasattr(ui, "disclaimer_banner")                 # the large banner was removed
 
 
 # --- charts -----------------------------------------------------------------------------------

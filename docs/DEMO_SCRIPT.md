@@ -7,7 +7,7 @@
 3. Check the sidebar: both models say **READY** and Track A data says **KAGGLE_REAL**.
 4. Optional: in *Settings*, press **Delete all transactions** (and confirm) so the demo starts from zero.
 
-The red/amber banner at the top of every page says **NOT REAL BANK TRANSACTIONS** - point to it first.
+The small line at the top of the sidebar says **Academic prototype, NOT REAL BANK TRANSACTIONS** (and the Live Simulation page repeats it above the feed) - point to it first.
 
 ---
 

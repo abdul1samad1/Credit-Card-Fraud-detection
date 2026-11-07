@@ -39,3 +39,6 @@ implemented; Phase 7 awaits the user's final approval. Nothing further is planne
 - Installed: pandas 3.1.1, numpy 2.5.4, scikit-learn 1.9.1, imbalanced-learn 0.14.2, streamlit 1.67.0, plotly 7.1.0, joblib 1.6.0, pytest 9.2.0, sqlite3 3.50.4. `pip check`: no broken requirements.
 - Code must stay compatible with pandas 2.x and 3.x (avoid chained assignment, don't rely on default string dtype).
 - Activate: `venv\Scripts\Activate.ps1`.
+
+## Change after completion
+- Removed the large amber disclaimer banner from the top of all pages. The short muted line "Academic prototype, NOT REAL BANK TRANSACTIONS" stays in the sidebar (`config.DISCLAIMER_SHORT`), and the Live Simulation page keeps its own label above the feed. Tests, README and docs updated; 307 tests pass with `-W error`.

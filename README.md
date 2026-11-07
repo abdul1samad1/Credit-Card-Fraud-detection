@@ -235,7 +235,7 @@ rows with a 2.03% fraud rate versus 0.17% overall.
 ## Ethics and security
 
 - All data shown is synthetic or from a public research dataset (anonymised by its authors). No real personal or card data is used or stored.
-- Every page shows "NOT REAL BANK TRANSACTIONS". The tool is for teaching, not for deciding anything about real people.
+- The sidebar of every page shows "Academic prototype, NOT REAL BANK TRANSACTIONS", and the Live Simulation page repeats it above the feed. The tool is for teaching, not for deciding anything about real people.
 - A real fraud system could wrongly block honest customers or miss criminals; precision, recall and the chosen threshold
   show this trade-off openly. Decisions that affect people need a human in the loop.
 - The synthetic label is stored apart from the model inputs so that results cannot be accidentally inflated.

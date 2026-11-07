@@ -4,7 +4,7 @@ Only this module and app.py / pages/ import Streamlit. The backend modules
 (predict, database, simulator, ...) stay free of Streamlit.
 
 Contents
-  CSS + layout   : inject_css, disclaimer_banner, page_header, kpi_card, kpi_row, empty_state
+  CSS + layout   : inject_css, page_header, kpi_card, kpi_row, empty_state
   badges         : badge_class / badge_html / status_badge
   charts         : risk_gauge, risk_histogram, transactions_over_time, prediction_breakdown,
                    pr_curve_figure  (plain Plotly figures, one dark template)
@@ -28,7 +28,7 @@ THEME = config.THEME
 TRAIN_COMMAND = "python -m src.train_model --track all"
 
 # --------------------------------------------------------------------------- #
-# CSS, banner, header
+# CSS, header
 # --------------------------------------------------------------------------- #
 _CSS = f"""
 <style>
@@ -53,10 +53,6 @@ _CSS = f"""
 .fd-badge-danger  {{ color: {THEME['danger']};  background: rgba(239, 68, 68, 0.14);  border-color: rgba(239, 68, 68, 0.45); }}
 .fd-badge-warning {{ color: {THEME['warning']}; background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.45); }}
 .fd-badge-neutral {{ color: {THEME['neutral']}; background: rgba(148, 163, 184, 0.12); border-color: rgba(148, 163, 184, 0.35); }}
-.fd-banner {{
-    background: rgba(245, 158, 11, 0.10); border: 1px solid rgba(245, 158, 11, 0.45);
-    border-radius: 10px; padding: 0.55rem 0.9rem; font-size: 0.85rem; margin-bottom: 0.75rem;
-}}
 .fd-table {{ width: 100%; border-collapse: collapse; font-size: 0.82rem; }}
 .fd-table th {{ text-align: left; color: {THEME['neutral']}; font-weight: 600; padding: 0.3rem 0.5rem;
     border-bottom: 1px solid rgba(148, 163, 184, 0.25); }}
@@ -73,19 +69,13 @@ _CSS = f"""
 
 
 def inject_css():
-    """Add the small stylesheet (cards, badges, banner). Plain CSS classes only."""
+    """Add the small stylesheet (cards, badges, tables). Plain CSS classes only."""
     st.markdown(_CSS, unsafe_allow_html=True)
 
 
-def disclaimer_banner():
-    """Visible academic-prototype notice, shown on every page by app.py."""
-    st.markdown(f'<div class="fd-banner"><b>{html.escape(config.DISCLAIMER)}</b></div>', unsafe_allow_html=True)
-
-
 def page_header(title, subtitle=None):
-    """Top of every page: disclaimer banner, title, description and (if needed) the
-    'models missing' message. Every page calls this, so each page is complete on its own."""
-    disclaimer_banner()
+    """Top of every page: title, description and (if needed) the 'models missing' message.
+    The academic-prototype notice is the small line in the sidebar (see sidebar_status)."""
     st.title(title)
     if subtitle:
         st.caption(subtitle)
@@ -355,7 +345,7 @@ def sidebar_status():
     status = model_status()
     sim = st.session_state.get("simulator")
     with st.sidebar:
-        st.caption("NOT REAL BANK TRANSACTIONS")
+        st.caption(config.DISCLAIMER_SHORT)
         st.markdown("**System status**")
         for track, label in (("B", "Track B model (behavioural)"), ("A", "Track A model (Kaggle)")):
             s = status[track]
